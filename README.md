@@ -39,13 +39,13 @@ When I'm not working with data, I enjoy gardening, cooking, and going on drives.
 <p>
   <!-- 💡 Go to Shields.io to create your own badges -->
   <img src="https://img.shields.io/badge/SQL-Intermediate-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Skill Badge">
-  <img src="https://img.shields.io/badge/Power%20BI-Advanced-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
+  <img src="https://img.shields.io/badge/Power%20BI-Advanced-F2C811?style=flat&logo=powerbi&logoColor=white" alt="Power BI Skill Badge">
   <img src="https://img.shields.io/badge/Excel-Expert-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
 </p>
 
 #### Programming & Automation
 <p>
-  <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
+  <img src="https://img.shields.io/badge/Python-Intermediate-4479A1?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
   <img src="https://img.shields.io/badge/R-Beginner-276DC3?style=flat&logo=r&logoColor=white" alt="R Skill Badge">
   <img src="https://img.shields.io/badge/Power%20Apps-Beginner-276DC3?style=flat&logo=powerApps&logoColor=white" alt="PowerApps Skill Badge">
   <img src="https://img.shields.io/badge/Alteryx-Beginner-276DC3?style=flat&logo=Alteryx&logoColor=white" alt="Alteryx Skill Badge">
@@ -53,15 +53,15 @@ When I'm not working with data, I enjoy gardening, cooking, and going on drives.
 
 #### Business Intelligence & Analytics
 <p>
-  <img src="https://img.shields.io/badge/A%2FB%20Testing-Intermediate-FF6B6B?style=flat" alt="A/B Testing Skill Badge">
-  <img src="https://img.shields.io/badge/Statistical%20Analysis-Intermediate-4ECDC4?style=flat" alt="Statistical Analysis Skill Badge">
-  <img src="https://img.shields.io/badge/Predictive%20Modeling-Intermediate-45B7D1?style=flat" alt="Predictive Modeling Skill Badge">
-  <img src="https://img.shields.io/badge/KPI%20Development-Expert-96CEB4?style=flat" alt="KPI Development Skill Badge">
+  <img src="https://img.shields.io/badge/A%2FB%20Testing-Intermediate-4479A1?style=flat" alt="A/B Testing Skill Badge">
+  <img src="https://img.shields.io/badge/Statistical%20Analysis-Expert-217346?style=flat" alt="Statistical Analysis Skill Badge">
+  <img src="https://img.shields.io/badge/Predictive%20Modeling-Intermediate-4479A1?style=flat" alt="Predictive Modeling Skill Badge">
+  <img src="https://img.shields.io/badge/KPI%20Development-Expert-217346?style=flat" alt="KPI Development Skill Badge">
 </p>
 
 #### Techniques
 <p>
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Expert-FF6B6B?style=flat" alt="Lean Six Sigma Skill Badge">
-  <img src="https://img.shields.io/badge/JIRA-Beginner-4ECDC4?style=flat" alt="JIRA Skill Badge">
+  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Expert-217346?style=flat" alt="Lean Six Sigma Skill Badge">
+  <img src="https://img.shields.io/badge/JIRA-Beginner-276DC3?style=flat" alt="JIRA Skill Badge">
   
 </p>
